@@ -17,7 +17,6 @@ Product engineer. I build web platforms end to end, and in my own time I ship na
 - Marketplace automation for a catalog of a few million products: listings, automatic pricing and price history
 - Scaling the database and API behind it (indexing, query rewrites, bulk updates, caching, job queues, partitioning): repricing runs for the biggest games went from 5+ hours to ~10 minutes
 - A web-components library that standardized UI across sites
-- Go + React admin systems for restaurants and hotels
 
 ### Stack
 
